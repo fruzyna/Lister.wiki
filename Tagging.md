@@ -1,4 +1,4 @@
-# How to tag items
+### How to tag items
 * Color Tag - # then 3 hex numbers changes text color to that hex color code
 * Person Tag - @ then string before first space
 * Regular Tag - * then string before first space
